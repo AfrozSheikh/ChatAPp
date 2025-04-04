@@ -12,7 +12,7 @@ dotenv.config();
 app.use(express.json());
 app.use(cors());
 app.use(cookieParser());
-const PORT=process.env.PORT || 4001 ;
+const PORT= 4000 ;
 const URI=process.env.MONGODB_URI;
 
 try {
